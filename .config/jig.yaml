@@ -5,6 +5,7 @@ gates:
   # Full local checks before a push: typecheck, versions, tests, scene gate, media freshness.
   command: npm run gate
 repository:
+  icon: assets/icon.svg
   base_branch: main
 review:
   repo_slug: liqweed/motion-kit
